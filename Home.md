@@ -10,3 +10,4 @@ Tasks (22.8.2018)
 * OOP implementation - functions
 * Pathfinding
 * Categorizing
+* Error handling
