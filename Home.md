@@ -3,11 +3,4 @@ Idea is to write a program that has a graph. The graph can be analyzed with diff
 
 First it's more important to have something to test but in the future efficiency should be top priority.
 
-Tasks (22.8.2018)
-* IO from/to file
-* User input from console (needed?)
-* OOP implementation - used datastructure?
-* OOP implementation - functions
-* Pathfinding
-* Categorizing
-* Error handling
+Todo moved to projects tab.
